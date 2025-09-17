@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD with HTML, CSS and JS</title>
+</head>
+<body onload="readAll()">
+    <div class="container">
+        <div class="form_container">
+
+            <!-- ✅ Message Box -->
+            <div class="message"></div>
+
+            <!-- Create Form -->
+            <form class="create_form" style="display:none;">
+                <input type="text" placeholder="Enter Name" class="name">
+                <input type="text" placeholder="Enter Email" class="email">
+                <button type="button" onclick="add()">Create</button>
+            </form>
+
+            <!-- Update Form -->
+            <form class="update_form" style="display:none;">
+                <input type="text" hidden class="update_id">
+                <input type="text" placeholder="Enter Name" class="uname">
+                <input type="text" placeholder="Enter Email" class="uemail">
+                <button type="button" onclick="update()">Update</button>
+            </form>
+
+            <!-- Add button -->
+            <button class="addbtn" onclick="createForm()">Add +</button>
+            <!-- Reset Button -->
+            <button class="resetbtn" onclick="resetData()">Reset All</button>
+
+            <br/>
+
+            <!-- Data Table -->
+            <table class="table" border="1" cellpadding="10">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody class="table_data">
+                    <!-- Rows will be added dynamically -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="crud.js"></script>
+</body>
+</html>

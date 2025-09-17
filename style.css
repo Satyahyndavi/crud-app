@@ -1,0 +1,185 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.form_container {
+  width: 30vw;
+  min-height: 80vh;
+  background-color: white;
+  border-radius: 10px;
+  padding: 20px;
+  overflow-y: auto;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+/* ✅ Message box */
+.message {
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 5px;
+  display: none; /* default ga hide */
+  font-size: 14px;
+  text-align: center;
+}
+
+/* Success message */
+.message.success {
+  background-color: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+/* Error message */
+.message.error {
+  background-color: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+/* Input fields */
+.create_form input, 
+.update_form input {
+  width: 100%;
+  padding: 8px;
+  font-size: 15px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* Buttons inside forms */
+.create_form button, 
+.update_form button {
+  padding: 10px;
+  background-color: green;
+  color: white;
+  border: none;
+  font-size: 15px;
+  width: 100%;
+  border-radius: 5px;
+}
+
+.create_form button:hover, 
+.update_form button:hover {
+  background-color: rgb(4, 82, 4);
+  cursor: pointer;
+}
+
+/* Add button */
+.addbtn {
+  padding: 8px 15px;
+  background-color: green;
+  color: white;
+  font-size: 15px;
+  border: none;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+.addbtn:hover {
+  background-color: rgb(3, 69, 3);
+  cursor: pointer;
+}
+
+/* Reset button */
+.resetbtn {
+  padding: 8px 15px;
+  background-color: orange;
+  color: white;
+  font-size: 15px;
+  border: none;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+.resetbtn:hover {
+  background-color: darkorange;
+  cursor: pointer;
+}
+
+/* Table */
+.table {
+  margin-top: 15px;
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.table th, 
+.table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+}
+
+.table th {
+  background-color: #f2f2f2;
+}
+
+/* Row hover effect */
+.table tr:hover {
+  background-color: #f9f9f9;
+}
+
+/* Action buttons inside table */
+.table button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  margin-right: 5px;
+}
+
+/* Update button */
+.table button:nth-child(1) {
+  background-color: green;
+}
+.table button:nth-child(1):hover {
+  background-color: rgb(4, 82, 4);
+}
+
+/* Delete button */
+.table button:nth-child(2) {
+  background-color: red;
+}
+.table button:nth-child(2):hover {
+  background-color: darkred;
+}
+
+/* Responsive */
+@media screen and (max-width: 400px) {
+  .form_container {
+    width: 95vw;
+    height: auto;
+  }
+}
+
+@media screen and (min-width: 400px) and (max-width: 800px) {
+  .form_container {
+    width: 70vw;
+  }
+}
